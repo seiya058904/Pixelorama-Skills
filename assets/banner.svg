@@ -1,29 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
-<title id="title">Pixelorama Skills</title><desc id="desc">Decorative pixel-art editor illustration. Describe, draw, refine. Portable workflows for AI-assisted pixel art.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111628"/><stop offset="1" stop-color="#202c41"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a2b4e9" stroke-opacity=".055"/></pattern></defs>
-<rect width="1280" height="440" rx="22" fill="url(#bg)"/><rect width="1280" height="440" rx="22" fill="url(#grid)"/>
-<g font-family="Arial,Helvetica,sans-serif"><text x="66" y="70" fill="#9ab8c7" font-size="13" letter-spacing="3">OPEN WORKFLOWS / PIXEL ART</text><text x="62" y="160" fill="#edf3f9" font-size="67" font-weight="700" letter-spacing="-2">Pixelorama</text><text x="62" y="234" fill="#8ae0c5" font-size="67" font-weight="700" letter-spacing="-2">Skills</text><text x="66" y="286" fill="#d4dfed" font-size="24">Describe. Draw. Refine.</text><text x="66" y="320" fill="#95a8be" font-size="17">One skill. Your agent. An editable canvas.</text>
-<g font-size="12" fill="#c8d7e5" letter-spacing="1"><rect x="66" y="357" width="125" height="30" rx="15" fill="#2c3a50"/><text x="85" y="377">AGENT SKILLS</text><rect x="203" y="357" width="72" height="30" rx="15" fill="#2c3a50"/><text x="224" y="377">MCP</text><rect x="287" y="357" width="88" height="30" rx="15" fill="#2c3a50"/><text x="308" y="377">.PXO</text></g></g>
-<g transform="translate(635,52)"><rect width="578" height="336" rx="15" fill="#0e1525" stroke="#45506c"/><path d="M15 0H563Q578 0 578 15V43H0V15Q0 0 15 0Z" fill="#2c3950"/><circle cx="23" cy="22" r="4" fill="#89a1b7"/><circle cx="39" cy="22" r="4" fill="#89a1b7"/><circle cx="55" cy="22" r="4" fill="#89a1b7"/><text x="80" y="27" fill="#b2c3d5" font-family="Arial,sans-serif" font-size="12">YOUR PIXEL WORKSPACE</text>
-<rect x="20" y="62" width="388" height="252" rx="4" fill="#182039"/><rect x="426" y="62" width="132" height="252" rx="4" fill="#172234"/>
-<g shape-rendering="crispEdges" transform="translate(24,66)">
-<rect x="20" y="24" width="4" height="4" fill="#a2c9e2"/>
-<rect x="75" y="39" width="4" height="4" fill="#a2c9e2"/>
-<rect x="128" y="18" width="4" height="4" fill="#a2c9e2"/>
-<rect x="210" y="38" width="4" height="4" fill="#a2c9e2"/>
-<rect x="274" y="18" width="4" height="4" fill="#a2c9e2"/>
-<rect x="330" y="44" width="4" height="4" fill="#a2c9e2"/>
-<rect x="352" y="86" width="4" height="4" fill="#a2c9e2"/>
-<rect x="40" y="85" width="4" height="4" fill="#a2c9e2"/>
-<path d="M274 34h32v8h8v32h-8v8h-32v-8h-8V42h8z" fill="#e9d5ad"/>
-<path d="M0 160h36v-20h24v-22h24v-26h28v26h24v18h28v-24h26V96h20v-28h24v28h20v22h24v16h32v-22h24v22h24v26h26v16H0z" fill="#354466"/>
-<path d="M0 180h42v-24h30v-18h24v18h20v24h40v-20h24v-20h24v-28h24v28h24v20h28v20h30v-18h26v18h44v64H0z" fill="#47667b"/>
-<rect y="198" width="380" height="46" fill="#284f61"/>
-<path d="M230 206h86v4h-86zm-30 12h138v4H200zm28 12h88v4h-88z" fill="#7dbbab"/>
-<path d="M20 188h62v-8H20zm12-8h38v-8H32zm10-8h18v-8H42z" fill="#8bd0a8"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Pixelorama Skills</title>
+<desc id="desc">A pixel lighthouse above a layered dusk landscape and a broken reflection in the bay.</desc>
+<defs>
+<g id="fir">
+<path fill="#16142d" d="M0 0H10V-30H30V-40H20V-60H10V-80H0V-60H-10V-40H-20V-30H0Z"/>
 </g>
-<g font-family="Arial,sans-serif" fill="#a4b8c9" font-size="11"><text x="441" y="87" letter-spacing="1">LAYERS</text>
-<rect x="438" y="109" width="108" height="34" rx="4" fill="#233249"/><rect x="447" y="118" width="16" height="16" rx="2" fill="#e9d5ad"/><text x="470" y="131" font-size="10">Highlights</text>
-<rect x="438" y="154" width="108" height="34" rx="4" fill="#233249"/><rect x="447" y="163" width="16" height="16" rx="2" fill="#8bd0a8"/><text x="470" y="176" font-size="10">Silhouette</text>
-<rect x="438" y="199" width="108" height="34" rx="4" fill="#233249"/><rect x="447" y="208" width="16" height="16" rx="2" fill="#47667b"/><text x="470" y="221" font-size="10">Background</text>
-<rect x="438" y="261" width="108" height="32" rx="4" fill="#88d6bb"/><text x="464" y="281" fill="#183c35" font-weight="700">EDITABLE</text></g></g></svg>
+</defs>
+<rect x="0" y="0" width="1200" height="520" rx="0" fill="#201737"/>
+<g transform="scale(10)" shape-rendering="crispEdges">
+<path fill="#312451" d="M0 20h120v1h-120Z"/>
+<path fill="#3c2d64" d="M0 21h120v1h-120Z"/>
+<path fill="#523373" d="M0 22h120v1h-120Z"/>
+<path fill="#70397b" d="M0 23h120v1h-120Z"/>
+<path fill="#903e79" d="M0 24h120v1h-120Z"/>
+<path fill="#b34c79" d="M0 25h120v1h-120Z"/>
+<path fill="#d35d79" d="M0 26h120v1h-120Z"/>
+<path fill="#ed7072" d="M0 27h120v1h-120Z"/>
+<path fill="#ff8d71" d="M0 28h120v1h-120Z"/>
+<path fill="#ffa06d" d="M0 29h120v1h-120Z"/>
+<path fill="#ffb76e" d="M0 30h120v1h-120Z"/>
+<path fill="#ffc37c" d="M0 31h120v1h-120ZM0 32h120v1h-120ZM0 33h120v1h-120Z"/>
+<path fill="#ffda78" d="M84 10h6v1h-6ZM82 11h10v1h-10ZM81 12h12v1h-12ZM80 13h14v1h-14ZM79 14h16v1h-16ZM78 15h18v1h-18ZM78 16h18v1h-18ZM78 17h18v1h-18ZM78 18h18v1h-18ZM78 19h18v1h-18ZM78 20h18v1h-18ZM78 21h18v1h-18ZM78 22h18v1h-18ZM78 23h18v1h-18ZM79 24h16v1h-16ZM80 25h14v1h-14ZM81 26h12v1h-12ZM82 27h10v1h-10ZM84 28h6v1h-6Z"/>
+<path fill="#755788" d="M5 0h1v1h-1ZM70 1h1v1h-1ZM101 13h1v1h-1ZM113 16h1v1h-1ZM66 9h1v1h-1ZM15 1h1v1h-1ZM101 5h1v1h-1ZM73 14h1v1h-1ZM113 2h1v1h-1ZM114 15h1v1h-1ZM60 0h1v1h-1ZM94 2h1v1h-1ZM67 3h1v1h-1ZM109 1h1v1h-1ZM74 5h1v1h-1ZM81 1h1v1h-1ZM68 17h1v1h-1ZM119 17h1v1h-1ZM104 3h1v1h-1ZM103 12h1v1h-1Z"/>
+<path fill="#ffeeaa" d="M108 7h1v1h-1ZM68 13h1v1h-1ZM68 14h1v1h-1ZM103 4h1v1h-1ZM58 0h1v1h-1ZM117 7h1v1h-1ZM110 5h1v1h-1ZM89 9h1v1h-1ZM109 14h1v1h-1ZM94 2h1v1h-1Z"/>
+<path fill="#633671" d="M0 36V22h2V24h2V25h2V27h2V27h2V28h2V29h2V28h2V27h2V23h2V23h2V21h2V21h2V21h2V21h2V22h2V25h2V26h2V27h2V29h2V29h2V28h2V25h2V24h2V21h2V20h2V19h2V21h2V22h2V24h2V26h2V27h2V28h2V29h2V29h2V28h2V26h2V24h2V22h2V20h2V20h2V20h2V23h2V23h2V25h2V27h2V27h2V28h2V27h2V27h2V24h2V24h2V23h2V22h2V22h2V23h2V23h2V23h2V24h2V26h2V36Z"/>
+<path fill="#302654" d="M0 36V25h2V26h2V28h2V29h2V31h2V33h2V32h2V31h2V29h2V28h2V26h2V25h2V25h2V25h2V25h2V27h2V28h2V31h2V32h2V32h2V33h2V31h2V29h2V28h2V27h2V25h2V24h2V25h2V26h2V27h2V29h2V32h2V33h2V32h2V33h2V32h2V29h2V28h2V26h2V24h2V25h2V25h2V26h2V28h2V29h2V31h2V33h2V32h2V31h2V31h2V29h2V27h2V27h2V26h2V26h2V26h2V28h2V29h2V29h2V31h2V36Z"/>
+</g>
+<rect x="0" y="320" width="1200" height="140" rx="0" fill="#2d4277"/>
+<g transform="scale(10)" shape-rendering="crispEdges">
+<path fill="#152f55" d="M2 32h6v1h-6ZM100 41h5v1h-5ZM3 39h4v1h-4ZM71 37h4v1h-4ZM17 33h7v1h-7ZM24 36h2v1h-2ZM43 40h2v1h-2ZM73 34h4v1h-4ZM32 37h3v1h-3ZM96 33h3v1h-3ZM48 42h6v1h-6ZM69 34h5v1h-5ZM77 33h3v1h-3ZM69 41h3v1h-3ZM27 36h8v1h-8ZM59 39h4v1h-4ZM89 33h3v1h-3ZM103 36h5v1h-5ZM40 40h5v1h-5ZM57 36h5v1h-5ZM25 39h2v1h-2ZM78 43h6v1h-6ZM113 33h4v1h-4ZM26 42h1v1h-1ZM85 39h2v1h-2ZM41 32h1v1h-1ZM13 42h8v1h-8ZM80 41h1v1h-1ZM19 38h5v1h-5ZM34 41h2v1h-2ZM95 39h7v1h-7ZM47 43h1v1h-1ZM88 33h2v1h-2ZM29 39h4v1h-4ZM50 41h2v1h-2ZM2 40h7v1h-7ZM52 35h6v1h-6ZM23 39h2v1h-2ZM1 41h8v1h-8ZM97 39h8v1h-8ZM119 43h5v1h-5ZM45 33h1v1h-1ZM23 37h8v1h-8ZM62 34h8v1h-8ZM29 38h8v1h-8Z"/>
+<path fill="#4963a1" d="M32 34h3v1h-3ZM91 40h5v1h-5ZM17 42h7v1h-7ZM38 37h5v1h-5ZM10 38h1v1h-1ZM55 41h2v1h-2ZM79 38h1v1h-1ZM30 32h3v1h-3ZM11 37h3v1h-3ZM24 36h7v1h-7ZM97 38h4v1h-4ZM63 32h7v1h-7ZM109 43h7v1h-7ZM101 38h3v1h-3ZM60 41h2v1h-2ZM37 32h2v1h-2ZM88 38h2v1h-2ZM97 37h1v1h-1ZM57 41h5v1h-5ZM5 42h1v1h-1ZM84 33h5v1h-5ZM6 40h3v1h-3ZM16 42h5v1h-5ZM107 43h2v1h-2ZM49 37h8v1h-8ZM83 34h8v1h-8ZM111 35h3v1h-3ZM92 35h2v1h-2ZM34 39h6v1h-6ZM81 35h4v1h-4ZM69 36h1v1h-1ZM80 37h6v1h-6ZM110 33h1v1h-1ZM3 40h5v1h-5ZM34 32h5v1h-5ZM40 34h4v1h-4ZM84 39h5v1h-5ZM98 39h8v1h-8ZM17 43h5v1h-5ZM0 38h5v1h-5ZM97 34h2v1h-2ZM106 40h8v1h-8ZM37 41h1v1h-1ZM44 37h7v1h-7ZM11 42h6v1h-6Z"/>
+<path fill="#ff866c" d="M81 32h9v1h-9ZM89 35h8v1h-8ZM88 38h4v1h-4ZM88 41h4v1h-4Z"/>
+<path fill="#ffda78" d="M86 33h4v1h-4ZM82 34h6v1h-6ZM82 36h11v1h-11ZM85 37h8v1h-8ZM88 39h5v1h-5ZM82 40h13v1h-13ZM85 42h7v1h-7ZM88 43h11v1h-11Z"/>
+</g>
+<path fill="#16142d" d="M0 440V280H70V300H110V320H190V360H230V380H290V410H400V440M1200 440V230H1160V260H1130V290H1060V320H1030V350H950V390H900V440"/>
+<use xlink:href="#fir" transform="translate(20 310) rotate(0) scale(3)"/>
+<use xlink:href="#fir" transform="translate(60 330) rotate(0) scale(1)"/>
+<use xlink:href="#fir" transform="translate(120 360) rotate(0) scale(1)"/>
+<use xlink:href="#fir" transform="translate(160 380) rotate(0) scale(2)"/>
+<use xlink:href="#fir" transform="translate(1020 345) rotate(0) scale(1)"/>
+<use xlink:href="#fir" transform="translate(1080 315) rotate(0) scale(1)"/>
+<use xlink:href="#fir" transform="translate(1130 290) rotate(0) scale(3)"/>
+<use xlink:href="#fir" transform="translate(1170 270) rotate(0) scale(1)"/>
+<path fill="#16142d" d="M670 360V320H700V300H730V190H720V180H730V150H720V140H740V130H750V120H760V130H770V140H790V150H780V180H790V190H780V300H800V320H830V360Z"/>
+<rect x="740" y="150" width="30" height="30" rx="0" fill="#fff5b6"/>
+<rect x="740" y="200" width="20" height="90" rx="0" fill="#fa8b6c"/>
+<rect x="740" y="230" width="30" height="20" rx="0" fill="#532451"/>
+<path fill="#ffdb89" d="M740 150L635 99V178L740 180Z" opacity=".16"/>
+<text x="44" y="113" fill="#fff2cf" font-family="Arial Black,Arial,sans-serif" font-size="99" font-weight="900" letter-spacing="-4">Pixelorama</text>
+<text x="42" y="202" fill="#ffdd85" font-family="Arial Black,Arial,sans-serif" font-size="101" font-weight="900" letter-spacing="-5">Skills</text>
+</svg>

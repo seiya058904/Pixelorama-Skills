@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Pixelorama Skills — Describe. Draw. Refine." width="100%">
+<img src="assets/banner.svg" alt="Pixelorama Skills — A pixel lighthouse above a layered dusk landscape and a broken reflection in the bay." width="100%">
 
 # Pixelorama Skills
 
